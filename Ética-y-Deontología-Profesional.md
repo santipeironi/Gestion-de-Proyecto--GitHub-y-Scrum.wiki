@@ -23,3 +23,16 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
 Subir en la Wiki la respuesta a la situación problemática del grupo en conjunto (NO DEBE SUPERAR LOS 10 -DIEZ- RENGLONES).
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+RESPUESTAS
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
+
+Si, se ha cometido delito debido a que se va en contra de las siguientes ley de "protección de datos personales" Ley 25.326. Ya que en ee ARTICULO 9° (Seguridad de los datos), se aclara que:
+
+    El responsable o usuario del archivo de datos debe adoptar las medidas técnicas y organizativas que resulten necesarias para garantizar la seguridad y confidencialidad de los datos personales, de modo de evitar su adulteración, pérdida, consulta o tratamiento no autorizado, y que permitan detectar desviaciones, intencionales o no, de información, ya sea que los riesgos provengan de la acción humana o del medio técnico utilizado.
+
