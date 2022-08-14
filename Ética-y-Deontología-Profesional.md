@@ -22,4 +22,4 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
-Subir en la Wiki la respuesta a la situación problemática del grupo en conjunto (NO DEBE SUPERAR LOS 10 -DIEZ- RENGLONES ).
+Subir en la Wiki la respuesta a la situación problemática del grupo en conjunto (NO DEBE SUPERAR LOS 10 -DIEZ- RENGLONES).
