@@ -38,3 +38,7 @@ Debido a que se va en contra de las siguientes ley de "protección de datos pers
 
     El responsable o usuario del archivo de datos debe adoptar las medidas técnicas y organizativas que resulten necesarias para garantizar la seguridad y confidencialidad de los datos personales, de modo de evitar su adulteración, pérdida, consulta o tratamiento no autorizado, y que permitan detectar desviaciones, intencionales o no, de información, ya sea que los riesgos provengan de la acción humana o del medio técnico utilizado.
 
+
+Respuesta 4:
+Según mi criterio los responsables de la publicación en diferentes medidas serían el dueño de la veterinaria ya que no solicitó consentimiento de compartir las fotos de las fichas a los dueños de los animales, el programador de la página web por no asesorarse de no divulgar información sensible de los dueños y el servidor por vincular las páginas que contenían información sensible al servidor. Los dueños de los animales deben brindar datos a la veterinaria para su uso profesional que no significa que sean publicados sin consentimiento.
+
