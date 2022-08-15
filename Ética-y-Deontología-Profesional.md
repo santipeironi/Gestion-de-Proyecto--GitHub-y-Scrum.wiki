@@ -22,9 +22,6 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
-Subir en la Wiki la respuesta a la situación problemática del grupo en conjunto (NO DEBE SUPERAR LOS 10 -DIEZ- RENGLONES).
-
-
 ----------------------------------------------------------------------------------------------------------------------------------------------------
                                                     RESPUESTAS
 ----------------------------------------------------------------------------------------------------------------------------------------------------
@@ -32,8 +29,12 @@ Subir en la Wiki la respuesta a la situación problemática del grupo en conjunt
 
 Respuesta 1:
 Si, SE HA COMETIDO DELITO.
-Debido a que se va en contra de las siguientes ley de "protección de datos personales" Ley 25.326. Ya que en ee ARTICULO 9° (Seguridad de los datos), se aclara que:
+Debido a que se va en contra de las siguiente ley de "protección de datos personales" Ley 25.326. Ya que en ee ARTICULO 9° (Seguridad de los datos), se aclara que:
     El responsable o usuario del archivo de datos debe adoptar las medidas técnicas y organizativas que resulten necesarias para garantizar la seguridad y confidencialidad de los datos personales, de modo de evitar su adulteración, pérdida, consulta o tratamiento no autorizado, y que permitan detectar desviaciones, intencionales o no, de información, ya sea que los riesgos provengan de la acción humana o del medio técnico utilizado.
+
+Respuesta 2:Han sido vulneradas:
+- la ley 25.326 (artículo 9, 
+
 
 Respuesta 4:
 Según mi criterio los responsables de la publicación en diferentes medidas serían el dueño de la veterinaria ya que no solicitó consentimiento de compartir las fotos de las fichas a los dueños de los animales, el programador de la página web por no asesorarse de no divulgar información sensible de los dueños y el servidor por vincular las páginas que contenían información sensible al servidor. Los dueños de los animales deben brindar datos a la veterinaria para su uso profesional que no significa que sean publicados sin consentimiento.
