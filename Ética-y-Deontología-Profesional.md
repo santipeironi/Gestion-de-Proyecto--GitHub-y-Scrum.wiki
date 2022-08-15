@@ -34,7 +34,7 @@ Debido a que se va en contra de las siguiente ley de "protección de datos perso
 
 Respuesta 2: 
 han sido vulneradas:
-- la ley 25.326 (articulo 5.1, artículo 9, atículo 10)
+-la ley 25.326 (articulo 5.1, artículo 9, atículo 10)
 
 Respuesta 4:
 Según mi criterio los responsables de la publicación en diferentes medidas serían el dueño de la veterinaria ya que no solicitó consentimiento de compartir las fotos de las fichas a los dueños de los animales, el programador de la página web por no asesorarse de no divulgar información sensible de los dueños y el servidor por vincular las páginas que contenían información sensible al servidor. Los dueños de los animales deben brindar datos a la veterinaria para su uso profesional que no significa que sean publicados sin consentimiento.
